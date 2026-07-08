@@ -1,0 +1,231 @@
+.dashboard {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 32px 20px 64px;
+}
+
+/* Header */
+
+.app-header h1 {
+  font-size: 32px;
+  font-weight: 600;
+  letter-spacing: -0.4px;
+  margin: 0 0 8px;
+}
+
+.app-header .subtitle {
+  color: var(--text-secondary);
+  font-size: 16px;
+  margin: 0 0 28px;
+}
+
+/* Status messages */
+
+.status-message {
+  color: var(--text-secondary);
+  padding: 40px 0;
+  text-align: center;
+}
+
+.status-message.status-error {
+  color: #d03b3b;
+}
+
+/* Stat cards */
+
+.stats-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.stat-card {
+  background: var(--surface-card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.stat-label {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}
+
+.stat-value {
+  font-size: 28px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-primary);
+}
+
+.stat-value-text {
+  font-size: 20px;
+  text-transform: capitalize;
+}
+
+.stat-detail {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+/* Controls */
+
+.controls {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.search-bar {
+  flex: 1;
+  min-width: 0;
+  padding: 10px 14px;
+  font-size: 15px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface-card);
+  color: var(--text-primary);
+}
+
+.search-bar::placeholder {
+  color: var(--text-muted);
+}
+
+.country-filter {
+  padding: 10px 14px;
+  font-size: 15px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface-card);
+  color: var(--text-primary);
+}
+
+.search-bar:focus,
+.country-filter:focus {
+  outline: 2px solid var(--country-usa);
+  outline-offset: 1px;
+}
+
+/* City list */
+
+.city-list {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface-card);
+  overflow-x: auto;
+}
+
+.city-list-header,
+.city-row {
+  display: grid;
+  grid-template-columns: 2.2fr 1.6fr 1fr 0.7fr 0.9fr 1.3fr 0.8fr 0.8fr;
+  gap: 12px;
+  align-items: center;
+  min-width: 760px;
+  padding: 12px 20px;
+}
+
+.city-list-header {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+  border-bottom: 1px solid var(--gridline);
+}
+
+.city-row {
+  border-top: 1px solid var(--gridline);
+  font-size: 14px;
+}
+
+.city-row:first-of-type {
+  border-top: none;
+}
+
+.city-row:hover {
+  background: color-mix(in srgb, var(--text-primary) 4%, transparent);
+}
+
+.city-name {
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.city-temp,
+.city-feels-like,
+.city-humidity,
+.city-wind {
+  font-variant-numeric: tabular-nums;
+}
+
+.city-country {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--text-secondary);
+}
+
+.country-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  background: var(--text-muted);
+}
+
+.country-usa .country-dot {
+  background: var(--country-usa);
+}
+
+.country-mexico .country-dot {
+  background: var(--country-mexico);
+}
+
+.country-canada .country-dot {
+  background: var(--country-canada);
+}
+
+.badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+  color: #fff;
+  white-space: nowrap;
+}
+
+.badge-opening {
+  background: var(--badge-opening);
+}
+
+.badge-final {
+  background: var(--badge-final);
+}
+
+.empty-state {
+  padding: 40px 20px;
+  text-align: center;
+  color: var(--text-muted);
+}
+
+@media (max-width: 720px) {
+  .stats-row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .controls {
+    flex-direction: column;
+  }
+}

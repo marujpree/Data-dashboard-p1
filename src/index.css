@@ -1,0 +1,54 @@
+:root {
+  --surface-page: #f9f9f7;
+  --surface-card: #fcfcfb;
+  --text-primary: #0b0b0b;
+  --text-secondary: #52514e;
+  --text-muted: #898781;
+  --border: rgba(11, 11, 11, 0.1);
+  --gridline: #e1e0d9;
+
+  --country-usa: #2a78d6;
+  --country-mexico: #008300;
+  --country-canada: #e34948;
+  --badge-opening: #eda100;
+  --badge-final: #4a3aa7;
+
+  font: 16px/145% system-ui, -apple-system, 'Segoe UI', sans-serif;
+  color-scheme: light dark;
+  color: var(--text-primary);
+  background: var(--surface-page);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --surface-page: #0d0d0d;
+    --surface-card: #1a1a19;
+    --text-primary: #ffffff;
+    --text-secondary: #c3c2b7;
+    --text-muted: #898781;
+    --border: rgba(255, 255, 255, 0.1);
+    --gridline: #2c2c2a;
+
+    --country-usa: #3987e5;
+    --country-mexico: #008300;
+    --country-canada: #e66767;
+    --badge-opening: #c98500;
+    --badge-final: #9085e9;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+#root {
+  min-height: 100svh;
+}
